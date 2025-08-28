@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cửa Hàng Tài Khoản Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header">
+            <div class="logo">Zalo</div>
+            <div class="auth-buttons">
+                <button>Đăng Nhập</button>
+                <button>Ví: 0đ</button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Gợi ý sản phẩm -->
+    <section class="product-suggestions">
+        <h2>Gợi ý sản phẩm cho bạn:</h2>
+        <div class="product">
+            <span>Acc Vn Lv5 Login Gg</span>
+            <span class="price">3.500đ</span>
+        </div>
+        <div class="product">
+            <span>Acc Lv8 India</span>
+            <span class="price">5.000đ</span>
+        </div>
+    </section>
+    
+    <!-- Danh sách sản phẩm -->
+    <section class="product-list">
+        <h2>Các tài khoản bán</h2>
+        <div class="product-item">
+            <img src="https://via.placeholder.com/200" alt="Acc Free Fire">
+            <div class="product-details">
+                <h3>Acc Free Fire India Lv8</h3>
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+                <div class="availability">Hiện có: 3</div>
+                <div class="sold">Đã bán: 0</div>
+                <span class="price">5.000đ</span>
+                <button class="buy-button">Mua ngay</button>
+            </div>
+        </div>
+        <div class="product-item">
+            <img src="https://via.placeholder.com/200" alt="Acc Lv8 India">
+            <div class="product-details">
+                <h3>Acc Lv8 India</h3>
+                <div class="rating">⭐⭐⭐⭐</div>
+                <div class="availability">Hiện có: 5</div>
+                <div class="sold">Đã bán: 10</div>
+                <span class="price">5.000đ</span>
+                <button class="buy-button">Mua ngay</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div>© 2025 Cửa Hàng Tài Khoản Game</div>
+    </footer>
+</body>
+</html>
